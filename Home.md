@@ -1,10 +1,11 @@
-Команда разработчиков:
-+ Канушин М.С. 
+# Online Chess
+
+This is a classic Chess game with a multiplayer feature.
+
+Developers team:
++ Max Kanushin
 
 Features:
-+ Поиск игр в локальной сети
-+ Поиск игр через сервер
-+ Подключение к ожидающему игроку
-+ Игра
-
-
++ Start dedicated game server on a desktop
++ Connect to dedicated server
++ Play Chess 
